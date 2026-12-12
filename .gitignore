@@ -1,0 +1,6 @@
+out/
+data/history/*
+data/logs/*
+!data/history/.gitkeep
+!data/logs/.gitkeep
+*.class
